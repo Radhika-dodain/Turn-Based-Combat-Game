@@ -1,0 +1,14 @@
+E:\TurnBasedCombatGame\bin\Debug\net10.0\TurnBasedCombatGame.exe
+E:\TurnBasedCombatGame\bin\Debug\net10.0\TurnBasedCombatGame.deps.json
+E:\TurnBasedCombatGame\bin\Debug\net10.0\TurnBasedCombatGame.runtimeconfig.json
+E:\TurnBasedCombatGame\bin\Debug\net10.0\TurnBasedCombatGame.dll
+E:\TurnBasedCombatGame\bin\Debug\net10.0\TurnBasedCombatGame.pdb
+E:\TurnBasedCombatGame\obj\Debug\net10.0\TurnBasedCombatGame.GeneratedMSBuildEditorConfig.editorconfig
+E:\TurnBasedCombatGame\obj\Debug\net10.0\TurnBasedCombatGame.AssemblyInfoInputs.cache
+E:\TurnBasedCombatGame\obj\Debug\net10.0\TurnBasedCombatGame.AssemblyInfo.cs
+E:\TurnBasedCombatGame\obj\Debug\net10.0\TurnBasedCombatGame.csproj.CoreCompileInputs.cache
+E:\TurnBasedCombatGame\obj\Debug\net10.0\TurnBasedCombatGame.dll
+E:\TurnBasedCombatGame\obj\Debug\net10.0\refint\TurnBasedCombatGame.dll
+E:\TurnBasedCombatGame\obj\Debug\net10.0\TurnBasedCombatGame.pdb
+E:\TurnBasedCombatGame\obj\Debug\net10.0\TurnBasedCombatGame.genruntimeconfig.cache
+E:\TurnBasedCombatGame\obj\Debug\net10.0\ref\TurnBasedCombatGame.dll
